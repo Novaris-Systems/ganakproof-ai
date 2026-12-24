@@ -1,0 +1,21 @@
+{
+  "_comment": "Held-out M1 questions, written at the same time as the sample questions and never used for tuning. Same matching rules as m1_sample_questions.json.",
+  "cases": [
+    {"id": "H01", "question": "What GPU temperature means we should cordon the node?", "source_kind": "runbook",
+     "expected": ["ngc-rb-005-thermal-and-power-events§1"]},
+    {"id": "H02", "question": "How quickly must an enterprise tenant be told about an incident?", "source_kind": "runbook",
+     "expected": ["ngc-rb-008-tenant-communication§1"]},
+    {"id": "H03", "question": "What does Xid 63 mean and when should the GPU reset happen?", "source_kind": "runbook",
+     "expected": ["ngc-rb-002-ecc-and-row-remapping§4"]},
+    {"id": "H04", "question": "What checks must pass after a GPU reset before the node goes back into service?", "source_kind": "runbook",
+     "expected": ["ngc-rb-007-gpu-reset-and-node-reboot§3"]},
+    {"id": "H05", "question": "Why does gpu-a09 keep overheating?", "source_kind": "incident",
+     "expected": ["incidents#INC-2026-0165", "incidents#INC-2026-0195", "node-history#gpu-a09", "ngc-rb-005-thermal-and-power-events§2"]},
+    {"id": "H06", "question": "Which node missed the September driver upgrade?", "source_kind": "node_history",
+     "expected": ["node-history#gpu-a26", "incidents#INC-2026-0223"]},
+    {"id": "H07", "question": "When is the weekly maintenance window?", "source_kind": "runbook",
+     "expected": ["ngc-rb-010-maintenance-windows-and-change-freeze§1"]},
+    {"id": "H08", "question": "What do we do if a fabric link flaps more than three times in an hour?", "source_kind": "runbook",
+     "expected": ["ngc-rb-004-nvlink-and-fabric-errors§3"]}
+  ]
+}
