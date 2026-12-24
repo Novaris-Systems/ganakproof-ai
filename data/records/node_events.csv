@@ -1,0 +1,416 @@
+event_id,date,node,event_type,details,reference
+NE-00001,2025-09-01,gpu-a19,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00002,2025-09-02,gpu-a04,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00003,2025-09-02,gpu-a09,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00004,2025-09-02,gpu-a10,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00005,2025-09-03,gpu-a01,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00006,2025-09-03,gpu-a08,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00007,2025-09-03,gpu-a11,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00008,2025-09-04,gpu-a02,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00009,2025-09-04,gpu-a16,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00010,2025-09-07,gpu-a12,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00011,2025-09-07,gpu-a27,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00012,2025-09-08,gpu-a23,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00013,2025-09-09,gpu-a06,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00014,2025-09-09,gpu-a18,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00015,2025-09-11,gpu-a07,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00016,2025-09-11,gpu-a21,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00017,2025-09-12,gpu-a03,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00018,2025-09-12,gpu-a15,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00019,2025-09-12,gpu-a28,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00020,2025-09-13,gpu-a22,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00021,2025-09-13,gpu-a30,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00022,2025-09-14,gpu-a14,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00023,2025-09-14,gpu-a25,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00024,2025-09-14,gpu-a26,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00025,2025-09-15,gpu-a24,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00026,2025-09-15,gpu-a31,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00027,2025-09-17,gpu-a32,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00028,2025-09-18,gpu-a20,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00029,2025-09-19,gpu-a13,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00030,2025-09-19,gpu-a17,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00031,2025-09-20,gpu-a05,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00032,2025-09-20,gpu-a29,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00033,2025-10-31,gpu-b03,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00034,2025-10-31,gpu-b31,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00035,2025-11-01,gpu-s03,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00036,2025-11-02,gpu-b04,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00037,2025-11-03,gpu-b02,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00038,2025-11-03,gpu-b06,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00039,2025-11-04,gpu-b26,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00040,2025-11-05,gpu-b11,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00041,2025-11-05,gpu-b15,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00042,2025-11-06,gpu-b20,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00043,2025-11-06,gpu-s02,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00044,2025-11-07,gpu-b05,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00045,2025-11-07,gpu-b07,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00046,2025-11-07,gpu-b10,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00047,2025-11-08,gpu-b13,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00048,2025-11-08,gpu-b14,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00049,2025-11-08,gpu-b30,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00050,2025-11-09,gpu-b12,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00051,2025-11-09,gpu-s01,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00052,2025-11-11,gpu-b24,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00053,2025-11-12,gpu-b16,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00054,2025-11-12,gpu-b18,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00055,2025-11-12,gpu-b23,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00056,2025-11-12,gpu-b29,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00057,2025-11-13,gpu-b19,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00058,2025-11-13,gpu-b25,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00059,2025-11-14,gpu-b01,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00060,2025-11-14,gpu-b08,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00061,2025-11-14,gpu-b09,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00062,2025-11-14,gpu-b21,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00063,2025-11-16,gpu-s04,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00064,2025-11-19,gpu-b17,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00065,2025-11-19,gpu-b22,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00066,2025-11-19,gpu-b27,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00067,2025-11-19,gpu-b28,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00068,2025-11-19,gpu-b32,Commissioned,Node commissioned; 72-hour burn-in passed on all 8 GPUs.,
+NE-00069,2026-01-03,gpu-b12,Incident,Node unreachable; restored in 1.1 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0001
+NE-00070,2026-01-04,gpu-b29,Incident,Fabric link flap; restored in 1.8 h. Faulty transceiver; replaced.,INC-2026-0002
+NE-00071,2026-01-06,gpu-a29,Incident,GPU fell off the bus GPU 4 (Xid 79); restored in 4.2 h. Riser card loosely seated; reseated during the drain.,INC-2026-0003
+NE-00072,2026-01-11,gpu-b18,Incident,PSU failure; restored in 5.4 h. Power supply unit failed; replaced under warranty.,INC-2026-0004
+NE-00073,2026-01-13,gpu-a04,Incident,Row remap pending GPU 3 (Xid 63); restored in 2.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0006
+NE-00074,2026-01-13,gpu-b14,Incident,GPU firmware timeout GPU 2 (Xid 119); restored in 3.3 h. Firmware timeout cleared by reset.,INC-2026-0005
+NE-00075,2026-01-15,gpu-a23,Incident,Uncorrectable ECC error GPU 3 (Xid 94); restored in 3.6 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0007
+NE-00076,2026-01-25,gpu-a04,Incident,NVLink error GPU 0 (Xid 74); restored in 4.3 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0011
+NE-00077,2026-01-27,gpu-a07,Incident,Row remap pending GPU 1 (Xid 63); restored in 1.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0012
+NE-00078,2026-01-28,gpu-b30,Incident,Thermal throttling GPU 4; restored in 3.8 h. Missing blanking panel disturbed rack airflow.,INC-2026-0013
+NE-00079,2026-01-29,gpu-b32,Incident,Thermal throttling GPU 3; restored in 4.0 h. Failed fan module in the node; replaced.,INC-2026-0014
+NE-00080,2026-01-30,gpu-b25,Incident,High single-bit ECC rate GPU 5 (Xid 92); restored in 3.2 h. Ageing HBM cells; remap applied at reset.,INC-2026-0015
+NE-00081,2026-01-31,gpu-b15,Incident,Uncorrectable ECC error GPU 6 (Xid 94); restored in 3.6 h. Uncorrectable error in one HBM row; row remapped at reset.,INC-2026-0016
+NE-00082,2026-02-01,gpu-a28,Incident,Uncorrectable ECC error GPU 3 (Xid 94); restored in 5.4 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0017
+NE-00083,2026-02-01,gpu-b14,Incident,Fabric link flap; restored in 1.6 h. Faulty transceiver; replaced.,INC-2026-0018
+NE-00084,2026-02-02,gpu-a07,Incident,GPU fell off the bus GPU 2 (Xid 79); restored in 4.9 h. GPU did not return after the cold power cycle; GPU replaced under RMA.,INC-2026-0019
+NE-00085,2026-02-02,gpu-a07,RMA raised,RMA for GPU 2 on gpu-a07: GPU did not return after the cold power cycle; GPU replaced under RMA.,RMA-2026-0001
+NE-00086,2026-02-02,gpu-b18,Incident,High single-bit ECC rate GPU 5 (Xid 92); restored in 2.6 h. Single-bit error rate stayed high after the reset; GPU replaced under RMA.,INC-2026-0020
+NE-00087,2026-02-02,gpu-b18,RMA raised,RMA for GPU 5 on gpu-b18: Single-bit error rate stayed high after the reset; GPU replaced under RMA.,RMA-2026-0002
+NE-00088,2026-02-03,gpu-b03,Incident,GPU firmware timeout GPU 5 (Xid 120); restored in 1.6 h. Firmware timeout cleared by reset.,INC-2026-0022
+NE-00089,2026-02-03,gpu-b28,Incident,Uncorrectable ECC error GPU 2 (Xid 48); restored in 6.7 h. Uncorrectable errors returned within 14 days of the reset; GPU replaced under RMA.,INC-2026-0023
+NE-00090,2026-02-03,gpu-b28,RMA raised,RMA for GPU 2 on gpu-b28: Uncorrectable errors returned within 14 days of the reset; GPU replaced under RMA.,RMA-2026-0003
+NE-00091,2026-02-04,gpu-a23,Incident,Node unreachable; restored in 1.6 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0024
+NE-00092,2026-02-06,gpu-b04,Incident,Row remap pending GPU 0 (Xid 63); restored in 2.8 h. Single row marked for replacement; remap applied at reset.,INC-2026-0028
+NE-00093,2026-02-06,gpu-b17,Incident,NVLink error GPU 6 (Xid 74); restored in 4.8 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0027
+NE-00094,2026-02-07,gpu-b16,Incident,PSU failure; restored in 3.0 h. Power supply unit failed; replaced under warranty.,INC-2026-0029
+NE-00095,2026-02-08,gpu-b03,Incident,Uncorrectable ECC error GPU 1 (Xid 94); restored in 3.4 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0030
+NE-00096,2026-02-08,gpu-b28,Incident,NVLink error GPU 5 (Xid 74); restored in 4.5 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0031
+NE-00097,2026-02-10,gpu-b15,Incident,PSU failure; restored in 2.3 h. Power supply unit failed; replaced under warranty.,INC-2026-0032
+NE-00098,2026-02-16,gpu-b08,Incident,Thermal throttling GPU 3; restored in 1.8 h. Missing blanking panel disturbed rack airflow.,INC-2026-0033
+NE-00099,2026-02-18,gpu-a01,Incident,Uncorrectable ECC error GPU 3 (Xid 48); restored in 4.7 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0035
+NE-00100,2026-02-18,gpu-a08,Incident,High single-bit ECC rate GPU 0 (Xid 92); restored in 2.4 h. Ageing HBM cells; remap applied at reset.,INC-2026-0037
+NE-00101,2026-02-18,gpu-b03,Incident,NVLink error GPU 6 (Xid 74); restored in 3.2 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0036
+NE-00102,2026-02-20,gpu-a11,Incident,GPU fell off the bus GPU 1 (Xid 79); restored in 7.8 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0039
+NE-00103,2026-02-21,gpu-b27,Incident,Fabric link flap; restored in 0.8 h. Loose fabric cable at the leaf switch.,INC-2026-0040
+NE-00104,2026-02-25,gpu-b01,Incident,Node unreachable; restored in 3.3 h. Out-of-memory on the host; kubelet limits corrected.,INC-2026-0042
+NE-00105,2026-02-25,gpu-b31,Incident,Fabric link flap; restored in 1.2 h. Loose fabric cable at the leaf switch.,INC-2026-0041
+NE-00106,2026-02-26,gpu-a15,Incident,GPU fell off the bus GPU 2 (Xid 79); restored in 4.7 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0044
+NE-00107,2026-03-05,gpu-a11,Incident,Uncorrectable ECC error GPU 6 (Xid 94); restored in 6.3 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0046
+NE-00108,2026-03-05,gpu-a29,Incident,Fabric link flap; restored in 1.6 h. Faulty transceiver; replaced.,INC-2026-0045
+NE-00109,2026-03-05,gpu-b11,Incident,Row remap pending GPU 2 (Xid 63); restored in 2.8 h. Single row marked for replacement; remap applied at reset.,INC-2026-0047
+NE-00110,2026-03-08,gpu-a32,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 6.4 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0048
+NE-00111,2026-03-10,gpu-a01,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00112,2026-03-10,gpu-a02,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00113,2026-03-10,gpu-a03,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00114,2026-03-10,gpu-a04,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00115,2026-03-10,gpu-a05,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00116,2026-03-10,gpu-a06,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00117,2026-03-10,gpu-a07,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00118,2026-03-10,gpu-a08,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00119,2026-03-10,gpu-a09,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00120,2026-03-10,gpu-a10,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00121,2026-03-10,gpu-a11,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00122,2026-03-10,gpu-a12,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00123,2026-03-10,gpu-a13,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00124,2026-03-10,gpu-a14,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00125,2026-03-10,gpu-a15,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00126,2026-03-10,gpu-a16,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00127,2026-03-10,gpu-a17,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00128,2026-03-10,gpu-a18,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00129,2026-03-10,gpu-a19,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00130,2026-03-10,gpu-a20,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00131,2026-03-10,gpu-a21,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00132,2026-03-10,gpu-a22,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00133,2026-03-10,gpu-a23,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00134,2026-03-10,gpu-a24,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00135,2026-03-10,gpu-a25,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00136,2026-03-10,gpu-a26,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00137,2026-03-10,gpu-a27,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00138,2026-03-10,gpu-a28,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00139,2026-03-10,gpu-a29,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00140,2026-03-10,gpu-a30,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00141,2026-03-10,gpu-a31,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00142,2026-03-10,gpu-a32,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00143,2026-03-10,gpu-b01,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00144,2026-03-10,gpu-b02,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00145,2026-03-10,gpu-b03,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00146,2026-03-10,gpu-b04,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00147,2026-03-10,gpu-b05,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00148,2026-03-10,gpu-b06,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00149,2026-03-10,gpu-b07,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00150,2026-03-10,gpu-b08,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00151,2026-03-10,gpu-b09,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00152,2026-03-10,gpu-b10,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00153,2026-03-10,gpu-b11,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00154,2026-03-10,gpu-b12,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00155,2026-03-10,gpu-b13,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00156,2026-03-10,gpu-b14,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00157,2026-03-10,gpu-b15,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00158,2026-03-10,gpu-b16,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00159,2026-03-10,gpu-b17,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00160,2026-03-10,gpu-b18,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00161,2026-03-10,gpu-b19,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00162,2026-03-10,gpu-b20,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00163,2026-03-10,gpu-b21,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00164,2026-03-10,gpu-b22,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00165,2026-03-10,gpu-b23,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00166,2026-03-10,gpu-b24,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00167,2026-03-10,gpu-b25,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00168,2026-03-10,gpu-b26,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00169,2026-03-10,gpu-b27,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00170,2026-03-10,gpu-b28,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00171,2026-03-10,gpu-b28,Incident,High single-bit ECC rate GPU 5 (Xid 92); restored in 2.7 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0051
+NE-00172,2026-03-10,gpu-b29,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00173,2026-03-10,gpu-b30,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00174,2026-03-10,gpu-b31,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00175,2026-03-10,gpu-b32,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00176,2026-03-10,gpu-s01,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00177,2026-03-10,gpu-s02,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00178,2026-03-10,gpu-s03,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00179,2026-03-10,gpu-s04,Driver and firmware upgrade,Fleet baseline 2025.4 → 2026.1 in the maintenance window.,CHG-2026-011
+NE-00180,2026-03-11,gpu-b01,Incident,Uncorrectable ECC error GPU 6 (Xid 95); restored in 3.6 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0053
+NE-00181,2026-03-11,gpu-b06,Incident,NVLink error GPU 3 (Xid 74); restored in 5.6 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0054
+NE-00182,2026-03-12,gpu-b06,Incident,Uncorrectable ECC error GPU 0 (Xid 48); restored in 4.5 h. Uncorrectable errors returned within 14 days of the reset; GPU replaced under RMA.,INC-2026-0055
+NE-00183,2026-03-12,gpu-b06,RMA raised,RMA for GPU 0 on gpu-b06: Uncorrectable errors returned within 14 days of the reset; GPU replaced under RMA.,RMA-2026-0004
+NE-00184,2026-03-13,gpu-b18,Incident,Row remap pending GPU 7 (Xid 63); restored in 2.4 h. Single row marked for replacement; remap applied at reset.,INC-2026-0056
+NE-00185,2026-03-17,gpu-a13,Incident,Row remap pending GPU 2 (Xid 63); restored in 1.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0058
+NE-00186,2026-03-19,gpu-a10,Incident,GPU firmware timeout GPU 6 (Xid 120); restored in 3.0 h. Firmware timeout cleared by reset.,INC-2026-0059
+NE-00187,2026-03-22,gpu-b08,Incident,Row remap pending GPU 0 (Xid 63); restored in 1.5 h. Single row marked for replacement; remap applied at reset.,INC-2026-0060
+NE-00188,2026-03-24,gpu-a16,Incident,PSU failure; restored in 4.0 h. Power supply unit failed; replaced under warranty.,INC-2026-0061
+NE-00189,2026-03-26,gpu-a22,Incident,Uncorrectable ECC error GPU 3 (Xid 95); restored in 3.1 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0062
+NE-00190,2026-04-01,gpu-a06,Incident,Fabric link flap; restored in 1.6 h. Loose fabric cable at the leaf switch.,INC-2026-0063
+NE-00191,2026-04-05,gpu-b16,Incident,"GPU firmware timeout GPU 1 (Xid 120); restored in 2.6 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0065
+NE-00192,2026-04-08,gpu-b12,Incident,NVLink error GPU 4 (Xid 74); restored in 5.9 h. Transient NVLink errors cleared by reset.,INC-2026-0066
+NE-00193,2026-04-09,gpu-b30,Incident,Fabric link flap; restored in 1.1 h. Loose fabric cable at the leaf switch.,INC-2026-0067
+NE-00194,2026-04-10,gpu-b23,Incident,PSU failure; restored in 3.4 h. Power supply unit failed; replaced under warranty.,INC-2026-0068
+NE-00195,2026-04-17,gpu-b04,Incident,Thermal throttling GPU 2; restored in 4.3 h. Missing blanking panel disturbed rack airflow.,INC-2026-0070
+NE-00196,2026-04-18,gpu-a27,Incident,Thermal throttling GPU 2; restored in 4.8 h. Failed fan module in the node; replaced.,INC-2026-0071
+NE-00197,2026-04-18,gpu-a28,Incident,"GPU firmware timeout GPU 6 (Xid 120); restored in 2.2 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0072
+NE-00198,2026-04-20,gpu-a29,Incident,GPU fell off the bus GPU 6 (Xid 79); restored in 5.7 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0073
+NE-00199,2026-04-22,gpu-b04,Incident,NVLink error GPU 4 (Xid 74); restored in 3.1 h. Transient NVLink errors cleared by reset.,INC-2026-0074
+NE-00200,2026-04-22,gpu-b16,Incident,Fabric link flap; restored in 1.3 h. Faulty transceiver; replaced.,INC-2026-0075
+NE-00201,2026-04-28,gpu-a14,Incident,High single-bit ECC rate GPU 3 (Xid 92); restored in 3.9 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0079
+NE-00202,2026-05-01,gpu-a08,Incident,Node unreachable; restored in 1.9 h. Out-of-memory on the host; kubelet limits corrected.,INC-2026-0081
+NE-00203,2026-05-02,gpu-a18,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 2.1 h. Ageing HBM cells; remap applied at reset.,INC-2026-0082
+NE-00204,2026-05-02,gpu-a20,Incident,Row remap pending GPU 5 (Xid 63); restored in 2.3 h. Single row marked for replacement; remap applied at reset.,INC-2026-0083
+NE-00205,2026-05-03,gpu-b14,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 8.0 h. Riser card loosely seated; reseated during the drain.,INC-2026-0085
+NE-00206,2026-05-03,gpu-b26,Incident,PSU failure; restored in 4.7 h. Power supply unit failed; replaced under warranty.,INC-2026-0084
+NE-00207,2026-05-04,gpu-b24,Incident,High single-bit ECC rate GPU 6 (Xid 92); restored in 2.7 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0087
+NE-00208,2026-05-05,gpu-a18,Incident,NVLink error GPU 5 (Xid 74); restored in 5.2 h. Transient NVLink errors cleared by reset.,INC-2026-0088
+NE-00209,2026-05-07,gpu-a08,Incident,Row remap pending GPU 2 (Xid 63); restored in 1.3 h. Single row marked for replacement; remap applied at reset.,INC-2026-0089
+NE-00210,2026-05-11,gpu-a12,Incident,Node unreachable; restored in 3.2 h. Out-of-memory on the host; kubelet limits corrected.,INC-2026-0091
+NE-00211,2026-05-13,gpu-b08,Incident,Fabric link flap; restored in 1.9 h. Faulty transceiver; replaced.,INC-2026-0093
+NE-00212,2026-05-17,gpu-a19,Incident,Thermal throttling GPU 5; restored in 4.6 h. Failed fan module in the node; replaced.,INC-2026-0095
+NE-00213,2026-05-17,gpu-b01,Incident,"GPU firmware timeout GPU 3 (Xid 120); restored in 1.5 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0094
+NE-00214,2026-05-18,gpu-b16,Incident,Uncorrectable ECC error GPU 0 (Xid 48); restored in 4.2 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0096
+NE-00215,2026-05-21,gpu-a03,Incident,Row remap pending GPU 2 (Xid 63); restored in 1.9 h. Single row marked for replacement; remap applied at reset.,INC-2026-0098
+NE-00216,2026-05-21,gpu-b06,Incident,High single-bit ECC rate GPU 3 (Xid 92); restored in 2.4 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0097
+NE-00217,2026-05-22,gpu-a04,Incident,High single-bit ECC rate GPU 5 (Xid 92); restored in 3.4 h. Ageing HBM cells; remap applied at reset.,INC-2026-0100
+NE-00218,2026-05-22,gpu-b18,Incident,PSU failure; restored in 4.2 h. Power supply unit failed; replaced under warranty.,INC-2026-0099
+NE-00219,2026-05-24,gpu-a12,Incident,Thermal throttling GPU 7; restored in 2.0 h. Missing blanking panel disturbed rack airflow.,INC-2026-0101
+NE-00220,2026-05-25,gpu-b06,Incident,Fabric link flap; restored in 0.5 h. Faulty transceiver; replaced.,INC-2026-0103
+NE-00221,2026-05-26,gpu-b28,Incident,PSU failure; restored in 2.0 h. Power supply unit failed; replaced under warranty.,INC-2026-0104
+NE-00222,2026-05-26,gpu-b29,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 3.5 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0105
+NE-00223,2026-05-28,gpu-a25,Incident,NVLink error GPU 4 (Xid 74); restored in 4.7 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0107
+NE-00224,2026-06-07,gpu-b24,Incident,Row remap pending GPU 2 (Xid 63); restored in 1.9 h. Single row marked for replacement; remap applied at reset.,INC-2026-0112
+NE-00225,2026-06-10,gpu-a03,Incident,"GPU firmware timeout GPU 5 (Xid 120); restored in 3.5 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0113
+NE-00226,2026-06-11,gpu-a14,Incident,Row remap pending GPU 2 (Xid 63); restored in 2.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0114
+NE-00227,2026-06-12,gpu-a12,Incident,Thermal throttling GPU 0; restored in 2.8 h. Failed fan module in the node; replaced.,INC-2026-0117
+NE-00228,2026-06-12,gpu-b20,Incident,High single-bit ECC rate GPU 4 (Xid 92); restored in 2.3 h. Ageing HBM cells; remap applied at reset.,INC-2026-0116
+NE-00229,2026-06-17,gpu-a19,Incident,Fabric link flap; restored in 1.6 h. Loose fabric cable at the leaf switch.,INC-2026-0119
+NE-00230,2026-06-20,gpu-b06,Incident,High single-bit ECC rate GPU 6 (Xid 92); restored in 2.3 h. Single-bit error rate stayed high after the reset; GPU replaced under RMA.,INC-2026-0120
+NE-00231,2026-06-20,gpu-b06,RMA raised,RMA for GPU 6 on gpu-b06: Single-bit error rate stayed high after the reset; GPU replaced under RMA.,RMA-2026-0005
+NE-00232,2026-06-21,gpu-b25,Incident,Row remap pending GPU 2 (Xid 63); restored in 1.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0121
+NE-00233,2026-06-22,gpu-b26,Incident,Row remap pending GPU 1 (Xid 63); restored in 2.1 h. Single row marked for replacement; remap applied at reset.,INC-2026-0122
+NE-00234,2026-06-24,gpu-a29,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 2.0 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0124
+NE-00235,2026-06-24,gpu-b32,Incident,Thermal throttling GPU 4; restored in 4.2 h. Failed fan module in the node; replaced.,INC-2026-0123
+NE-00236,2026-06-26,gpu-b19,Incident,GPU firmware timeout GPU 7 (Xid 120); restored in 2.5 h. Firmware timeout cleared by reset.,INC-2026-0125
+NE-00237,2026-06-29,gpu-b07,Incident,High single-bit ECC rate GPU 7 (Xid 92); restored in 3.0 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0127
+NE-00238,2026-07-02,gpu-b02,Incident,GPU fell off the bus GPU 2 (Xid 79); restored in 3.9 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0128
+NE-00239,2026-07-02,gpu-b03,Incident,Node unreachable; restored in 1.2 h. Out-of-memory on the host; kubelet limits corrected.,INC-2026-0129
+NE-00240,2026-07-05,gpu-a22,Incident,Fabric link flap; restored in 1.6 h. Loose fabric cable at the leaf switch.,INC-2026-0130
+NE-00241,2026-07-06,gpu-a14,Incident,Thermal throttling GPU 1; restored in 1.9 h. Failed fan module in the node; replaced.,INC-2026-0134
+NE-00242,2026-07-06,gpu-b09,Incident,NVLink error GPU 0 (Xid 74); restored in 3.8 h. NVLink errors returned after the reset; baseboard replaced under RMA.,INC-2026-0133
+NE-00243,2026-07-06,gpu-b09,RMA raised,RMA for GPU 0 on gpu-b09: NVLink errors returned after the reset; baseboard replaced under RMA.,RMA-2026-0006
+NE-00244,2026-07-06,gpu-b15,Incident,Uncorrectable ECC error GPU 2 (Xid 94); restored in 3.9 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0132
+NE-00245,2026-07-08,gpu-a22,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 2.4 h. Ageing HBM cells; remap applied at reset.,INC-2026-0135
+NE-00246,2026-07-10,gpu-a16,Incident,GPU fell off the bus GPU 2 (Xid 79); restored in 6.5 h. Riser card loosely seated; reseated during the drain.,INC-2026-0137
+NE-00247,2026-07-10,gpu-a24,Incident,High single-bit ECC rate GPU 0 (Xid 92); restored in 2.5 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0136
+NE-00248,2026-07-11,gpu-b07,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 7.2 h. Riser card loosely seated; reseated during the drain.,INC-2026-0138
+NE-00249,2026-07-12,gpu-a05,Incident,High single-bit ECC rate GPU 0 (Xid 92); restored in 3.0 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0139
+NE-00250,2026-07-13,gpu-b30,Incident,GPU fell off the bus GPU 4 (Xid 79); restored in 4.3 h. Riser card loosely seated; reseated during the drain.,INC-2026-0140
+NE-00251,2026-07-20,gpu-a10,Incident,Thermal throttling GPU 2; restored in 1.6 h. Failed fan module in the node; replaced.,INC-2026-0143
+NE-00252,2026-07-22,gpu-b13,Incident,High single-bit ECC rate GPU 6 (Xid 92); restored in 2.4 h. Single-bit error rate stayed high after the reset; GPU replaced under RMA.,INC-2026-0145
+NE-00253,2026-07-22,gpu-b13,RMA raised,RMA for GPU 6 on gpu-b13: Single-bit error rate stayed high after the reset; GPU replaced under RMA.,RMA-2026-0007
+NE-00254,2026-07-27,gpu-a12,Incident,Uncorrectable ECC error GPU 0 (Xid 94); restored in 2.6 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0148
+NE-00255,2026-07-29,gpu-a03,Incident,Fabric link flap; restored in 1.0 h. Faulty transceiver; replaced.,INC-2026-0150
+NE-00256,2026-08-01,gpu-a18,Incident,Fabric link flap; restored in 1.6 h. Faulty transceiver; replaced.,INC-2026-0151
+NE-00257,2026-08-01,gpu-a32,Incident,Node unreachable; restored in 3.4 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0152
+NE-00258,2026-08-01,gpu-b02,Incident,NVLink error GPU 6 (Xid 74); restored in 5.9 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0153
+NE-00259,2026-08-01,gpu-b32,Incident,Row remap pending GPU 4 (Xid 63); restored in 2.9 h. Single row marked for replacement; remap applied at reset.,INC-2026-0154
+NE-00260,2026-08-02,gpu-b25,Incident,Row remap pending GPU 7 (Xid 63); restored in 2.5 h. Single row marked for replacement; remap applied at reset.,INC-2026-0155
+NE-00261,2026-08-09,gpu-a02,Incident,Uncorrectable ECC error GPU 3 (Xid 94); restored in 6.4 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0156
+NE-00262,2026-08-10,gpu-b31,Incident,Row remap pending GPU 1 (Xid 63); restored in 1.6 h. Single row marked for replacement; remap applied at reset.,INC-2026-0157
+NE-00263,2026-08-12,gpu-b19,Incident,Fabric link flap; restored in 0.7 h. Faulty transceiver; replaced.,INC-2026-0159
+NE-00264,2026-08-13,gpu-b13,Incident,Row remap pending GPU 5 (Xid 63); restored in 1.1 h. Single row marked for replacement; remap applied at reset.,INC-2026-0161
+NE-00265,2026-08-13,gpu-b25,Incident,GPU fell off the bus GPU 1 (Xid 79); restored in 6.4 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0160
+NE-00266,2026-08-14,gpu-b09,Incident,Thermal throttling GPU 2; restored in 2.0 h. Missing blanking panel disturbed rack airflow.,INC-2026-0162
+NE-00267,2026-08-17,gpu-a23,Incident,Fabric link flap; restored in 1.9 h. Loose fabric cable at the leaf switch.,INC-2026-0164
+NE-00268,2026-08-19,gpu-a09,Incident,Thermal throttling GPU 1; restored in 3.0 h. Rack R3 airflow restriction behind the cable tray.,INC-2026-0165
+NE-00269,2026-08-20,gpu-b27,Incident,Thermal throttling GPU 3; restored in 4.5 h. Failed fan module in the node; replaced.,INC-2026-0166
+NE-00270,2026-08-26,gpu-a30,Incident,High single-bit ECC rate GPU 2 (Xid 92); restored in 3.1 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0167
+NE-00271,2026-08-26,gpu-b10,Incident,Fabric link flap; restored in 0.8 h. Faulty transceiver; replaced.,INC-2026-0168
+NE-00272,2026-08-31,gpu-b07,Incident,NVLink error GPU 0 (Xid 74); restored in 4.4 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0172
+NE-00273,2026-08-31,gpu-b09,Incident,Thermal throttling GPU 3; restored in 2.8 h. Failed fan module in the node; replaced.,INC-2026-0171
+NE-00274,2026-09-01,gpu-b31,Incident,Fabric link flap; restored in 0.7 h. Faulty transceiver; replaced.,INC-2026-0173
+NE-00275,2026-09-02,gpu-a15,Incident,Node unreachable; restored in 1.4 h. Out-of-memory on the host; kubelet limits corrected.,INC-2026-0174
+NE-00276,2026-09-07,gpu-a32,Incident,High single-bit ECC rate GPU 2 (Xid 92); restored in 2.0 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0175
+NE-00277,2026-09-08,gpu-a01,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00278,2026-09-08,gpu-a02,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00279,2026-09-08,gpu-a03,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00280,2026-09-08,gpu-a04,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00281,2026-09-08,gpu-a05,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00282,2026-09-08,gpu-a06,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00283,2026-09-08,gpu-a07,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00284,2026-09-08,gpu-a08,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00285,2026-09-08,gpu-a09,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00286,2026-09-08,gpu-a10,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00287,2026-09-08,gpu-a11,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00288,2026-09-08,gpu-a12,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00289,2026-09-08,gpu-a13,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00290,2026-09-08,gpu-a14,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00291,2026-09-08,gpu-a15,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00292,2026-09-08,gpu-a16,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00293,2026-09-08,gpu-a17,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00294,2026-09-08,gpu-a18,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00295,2026-09-08,gpu-a19,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00296,2026-09-08,gpu-a20,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00297,2026-09-08,gpu-a21,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00298,2026-09-08,gpu-a22,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00299,2026-09-08,gpu-a23,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00300,2026-09-08,gpu-a24,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00301,2026-09-08,gpu-a25,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00302,2026-09-08,gpu-a26,Upgrade skipped,Node held by tenant job past the window; 2026.3 upgrade not applied. Left on 2026.1.,CHG-2026-047
+NE-00303,2026-09-08,gpu-a27,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00304,2026-09-08,gpu-a28,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00305,2026-09-08,gpu-a29,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00306,2026-09-08,gpu-a30,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00307,2026-09-08,gpu-a31,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00308,2026-09-08,gpu-a32,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00309,2026-09-08,gpu-b01,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00310,2026-09-08,gpu-b02,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00311,2026-09-08,gpu-b03,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00312,2026-09-08,gpu-b04,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00313,2026-09-08,gpu-b05,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00314,2026-09-08,gpu-b06,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00315,2026-09-08,gpu-b07,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00316,2026-09-08,gpu-b08,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00317,2026-09-08,gpu-b09,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00318,2026-09-08,gpu-b10,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00319,2026-09-08,gpu-b11,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00320,2026-09-08,gpu-b12,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00321,2026-09-08,gpu-b13,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00322,2026-09-08,gpu-b14,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00323,2026-09-08,gpu-b15,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00324,2026-09-08,gpu-b16,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00325,2026-09-08,gpu-b17,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00326,2026-09-08,gpu-b18,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00327,2026-09-08,gpu-b19,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00328,2026-09-08,gpu-b20,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00329,2026-09-08,gpu-b21,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00330,2026-09-08,gpu-b22,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00331,2026-09-08,gpu-b23,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00332,2026-09-08,gpu-b24,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00333,2026-09-08,gpu-b25,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00334,2026-09-08,gpu-b26,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00335,2026-09-08,gpu-b27,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00336,2026-09-08,gpu-b28,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00337,2026-09-08,gpu-b29,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00338,2026-09-08,gpu-b30,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00339,2026-09-08,gpu-b31,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00340,2026-09-08,gpu-b32,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00341,2026-09-08,gpu-s01,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00342,2026-09-08,gpu-s02,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00343,2026-09-08,gpu-s03,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00344,2026-09-08,gpu-s04,Driver and firmware upgrade,Fleet baseline 2026.1 → 2026.3 in the maintenance window.,CHG-2026-047
+NE-00345,2026-09-09,gpu-a06,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 3.2 h. Riser card loosely seated; reseated during the drain.,INC-2026-0176
+NE-00346,2026-09-12,gpu-a12,Incident,"GPU firmware timeout GPU 7 (Xid 119); restored in 2.3 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0177
+NE-00347,2026-09-13,gpu-b15,Incident,GPU fell off the bus GPU 6 (Xid 79); restored in 3.4 h. Riser card loosely seated; reseated during the drain.,INC-2026-0178
+NE-00348,2026-09-14,gpu-a17,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 4.5 h. GPU 5 returned after cold power cycle; cause not found.,INC-2026-0179
+NE-00349,2026-09-14,gpu-b04,Incident,GPU firmware timeout GPU 0 (Xid 119); restored in 3.3 h. Firmware timeout cleared by reset.,INC-2026-0181
+NE-00350,2026-09-14,gpu-b08,Incident,Row remap pending GPU 3 (Xid 63); restored in 1.7 h. Single row marked for replacement; remap applied at reset.,INC-2026-0180
+NE-00351,2026-09-16,gpu-b03,Incident,"GPU firmware timeout GPU 1 (Xid 120); restored in 2.1 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0184
+NE-00352,2026-09-21,gpu-a25,Incident,High single-bit ECC rate GPU 3 (Xid 92); restored in 3.6 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0185
+NE-00353,2026-09-23,gpu-a28,Incident,Uncorrectable ECC error GPU 3 (Xid 95); restored in 6.0 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0186
+NE-00354,2026-09-25,gpu-b23,Incident,Node unreachable; restored in 2.1 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0188
+NE-00355,2026-09-27,gpu-a06,Incident,Uncorrectable ECC error GPU 0 (Xid 48); restored in 3.3 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0190
+NE-00356,2026-09-27,gpu-b12,Incident,NVLink error GPU 7 (Xid 74); restored in 4.2 h. Transient NVLink errors cleared by reset.,INC-2026-0189
+NE-00357,2026-09-28,gpu-a02,Incident,Fabric link flap; restored in 1.1 h. Loose fabric cable at the leaf switch.,INC-2026-0191
+NE-00358,2026-09-30,gpu-b25,Incident,Fabric link flap; restored in 1.8 h. Faulty transceiver; replaced.,INC-2026-0193
+NE-00359,2026-10-02,gpu-b30,Incident,PSU failure; restored in 4.3 h. Power supply unit failed; replaced under warranty.,INC-2026-0194
+NE-00360,2026-10-03,gpu-a09,Incident,Thermal throttling GPU 2; restored in 2.5 h. Rack R3 airflow restriction recurred; Facilities ticket reopened.,INC-2026-0195
+NE-00361,2026-10-04,gpu-a30,Incident,NVLink error GPU 0 (Xid 74); restored in 3.3 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0197
+NE-00362,2026-10-04,gpu-b27,Incident,NVLink error GPU 5 (Xid 74); restored in 3.4 h. NVLink errors cleared by reset; watched 7 days without recurrence.,INC-2026-0196
+NE-00363,2026-10-08,gpu-b05,Incident,Row remap failure GPU 2 (Xid 64); restored in 1.5 h. HBM bank on GPU 2 out of spare rows; GPU replaced under RMA.,INC-2026-0198
+NE-00364,2026-10-08,gpu-b05,RMA raised,RMA for GPU 2 on gpu-b05: HBM bank on GPU 2 out of spare rows; GPU replaced under RMA.,RMA-2026-0008
+NE-00365,2026-10-10,gpu-b05,Part replaced,GPU 2 replaced with an advance replacement unit; burn-in passed; returned to service with 8 GPUs (infrastructure lead approval).,RMA-2026-0008
+NE-00366,2026-10-13,gpu-a08,Incident,GPU fell off the bus GPU 6 (Xid 79); restored in 3.0 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0199
+NE-00367,2026-10-22,gpu-a17,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 6.0 h. Riser card for GPU 5 reseated; suspected intermittent PCIe contact.,INC-2026-0202
+NE-00368,2026-10-23,gpu-a04,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 3.6 h. Ageing HBM cells; remap applied at reset.,INC-2026-0203
+NE-00369,2026-10-23,gpu-a17,Reseat,GPU 5 and its riser card reseated during the drain after the second Xid 79.,
+NE-00370,2026-10-23,gpu-b15,Incident,Uncorrectable ECC error GPU 6 (Xid 48); restored in 4.2 h. Uncorrectable error in one HBM row; row remapped at reset.,INC-2026-0204
+NE-00371,2026-10-24,gpu-a18,Incident,Row remap pending GPU 1 (Xid 63); restored in 2.1 h. Single row marked for replacement; remap applied at reset.,INC-2026-0205
+NE-00372,2026-10-25,gpu-a27,Incident,Fabric link flap; restored in 1.6 h. Loose fabric cable at the leaf switch.,INC-2026-0206
+NE-00373,2026-11-03,gpu-a03,Incident,GPU fell off the bus GPU 2 (Xid 79); restored in 3.9 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0210
+NE-00374,2026-11-04,gpu-b01,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 3.5 h. GPU did not return after the cold power cycle; GPU replaced under RMA.,INC-2026-0211
+NE-00375,2026-11-04,gpu-b01,RMA raised,RMA for GPU 5 on gpu-b01: GPU did not return after the cold power cycle; GPU replaced under RMA.,RMA-2026-0009
+NE-00376,2026-11-05,gpu-a06,Incident,Node unreachable; restored in 1.1 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0213
+NE-00377,2026-11-05,gpu-b21,Incident,NVLink error GPU 3 (Xid 74); restored in 6.5 h. NVLink errors cleared by reset at the time.,INC-2026-0212
+NE-00378,2026-11-09,gpu-a10,Incident,Uncorrectable ECC error GPU 7 (Xid 48); restored in 4.3 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0215
+NE-00379,2026-11-11,gpu-a26,Incident,GPU firmware timeout GPU 0 (Xid 119); restored in 2.0 h. Firmware timeout cleared by reset.,INC-2026-0218
+NE-00380,2026-11-12,gpu-a09,Facilities,Rack R3 airflow ticket reopened; blanking panels and cable tray to be reworked.,FAC-2026-031
+NE-00381,2026-11-12,gpu-a12,Incident,Fabric link flap; restored in 1.7 h. Loose fabric cable at the leaf switch.,INC-2026-0219
+NE-00382,2026-11-14,gpu-a06,Incident,Uncorrectable ECC error GPU 3 (Xid 48); restored in 5.1 h. Uncorrectable error in one HBM row; row remapped at reset.,INC-2026-0220
+NE-00383,2026-11-14,gpu-a30,Incident,GPU fell off the bus GPU 7 (Xid 79); restored in 3.5 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0221
+NE-00384,2026-11-14,gpu-b14,Incident,Node unreachable; restored in 2.1 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0222
+NE-00385,2026-11-16,gpu-a26,Incident,GPU firmware timeout GPU 4 (Xid 120); restored in 2.5 h. Node missed the 2026-09-08 driver and firmware baseline; second firmware timeout in 7 days.,INC-2026-0223
+NE-00386,2026-11-16,gpu-b04,Incident,GPU fell off the bus GPU 0 (Xid 79); restored in 4.7 h. GPU did not return after the cold power cycle; GPU replaced under RMA.,INC-2026-0224
+NE-00387,2026-11-16,gpu-b04,RMA raised,RMA for GPU 0 on gpu-b04: GPU did not return after the cold power cycle; GPU replaced under RMA.,RMA-2026-0010
+NE-00388,2026-11-17,gpu-a30,Incident,Node unreachable; restored in 2.1 h. Kernel panic in the network driver; fixed in the next driver baseline.,INC-2026-0225
+NE-00389,2026-11-19,gpu-a29,Incident,Row remap pending GPU 6 (Xid 63); restored in 2.9 h. Single row marked for replacement; remap applied at reset.,INC-2026-0226
+NE-00390,2026-11-19,gpu-b17,Incident,NVLink error GPU 3 (Xid 74); restored in 3.8 h. NVLink errors returned after the reset; baseboard replaced under RMA.,INC-2026-0228
+NE-00391,2026-11-19,gpu-b17,RMA raised,RMA for GPU 3 on gpu-b17: NVLink errors returned after the reset; baseboard replaced under RMA.,RMA-2026-0011
+NE-00392,2026-11-20,gpu-a25,Incident,Fabric link flap; restored in 1.5 h. Faulty transceiver; replaced.,INC-2026-0230
+NE-00393,2026-11-20,gpu-b05,Incident,Uncorrectable ECC error GPU 6 (Xid 95); restored in 2.0 h. Uncorrectable error in one HBM row; remapped at reset.,INC-2026-0229
+NE-00394,2026-11-21,gpu-b28,Incident,Row remap pending GPU 5 (Xid 63); restored in 2.3 h. Single row marked for replacement; remap applied at reset.,INC-2026-0232
+NE-00395,2026-11-22,gpu-b17,Incident,High single-bit ECC rate GPU 7 (Xid 92); restored in 2.5 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0235
+NE-00396,2026-11-27,gpu-a01,Incident,High single-bit ECC rate GPU 7 (Xid 92); restored in 2.2 h. Single-bit error rate stayed high after the reset; GPU replaced under RMA.,INC-2026-0238
+NE-00397,2026-11-27,gpu-a01,RMA raised,RMA for GPU 7 on gpu-a01: Single-bit error rate stayed high after the reset; GPU replaced under RMA.,RMA-2026-0013
+NE-00398,2026-11-27,gpu-a20,Incident,Uncorrectable ECC error GPU 1 (Xid 94); restored in 4.9 h. Uncorrectable error in one HBM row; row remapped at reset.,INC-2026-0239
+NE-00399,2026-11-27,gpu-b21,Incident,NVLink error GPU 3 (Xid 74); restored in 0.0 h. NVLink fault on the GPU baseboard; errors returned after reset; baseboard RMA.,INC-2026-0237
+NE-00400,2026-11-27,gpu-b21,RMA raised,RMA for GPU 3 on gpu-b21: NVLink fault on the GPU baseboard; errors returned after reset; baseboard RMA.,RMA-2026-0012
+NE-00401,2026-11-28,gpu-b21,Out of service,Node cordoned pending baseboard replacement; academic jobs moved to gpu-s03.,RMA-2026-0012
+NE-00402,2026-11-30,gpu-a17,Incident,GPU fell off the bus GPU 5 (Xid 79); restored in 9.5 h. Intermittent PCIe fault on GPU 5 board; RMA raised (third Xid 79 in 90 days).,INC-2026-0240
+NE-00403,2026-11-30,gpu-a17,RMA raised,RMA for GPU 5 on gpu-a17: Intermittent PCIe fault on GPU 5 board; RMA raised (third Xid 79 in 90 days).,RMA-2026-0014
+NE-00404,2026-12-01,gpu-b05,Incident,Row remap failure GPU 6 (Xid 64); restored in 1.8 h. HBM on GPU 6 out of spare rows after repeated uncorrectable errors; GPU replaced under RMA.,INC-2026-0242
+NE-00405,2026-12-01,gpu-b05,RMA raised,RMA for GPU 6 on gpu-b05: HBM on GPU 6 out of spare rows after repeated uncorrectable errors; GPU replaced under RMA.,RMA-2026-0015
+NE-00406,2026-12-01,gpu-b17,Incident,High single-bit ECC rate GPU 2 (Xid 92); restored in 3.7 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0241
+NE-00407,2026-12-02,gpu-a17,Part replaced,GPU 5 replaced with an advance replacement unit in an emergency change; burn-in passed; returned with 8 GPUs (infrastructure lead approval).,RMA-2026-0014
+NE-00408,2026-12-04,gpu-a21,Incident,High single-bit ECC rate GPU 7 (Xid 92); restored in 3.4 h. Transient error burst; counters returned to baseline after reset.,INC-2026-0243
+NE-00409,2026-12-09,gpu-a20,Incident,Thermal throttling GPU 5; restored in 2.6 h. Failed fan module in the node; replaced.,INC-2026-0246
+NE-00410,2026-12-09,gpu-a32,Incident,"GPU firmware timeout GPU 5 (Xid 119); restored in 3.2 h. Firmware timeout; node driver at fleet baseline, no further action.",INC-2026-0244
+NE-00411,2026-12-09,gpu-b22,Incident,NVLink error GPU 7 (Xid 74); restored in 4.7 h. Transient NVLink errors cleared by reset.,INC-2026-0245
+NE-00412,2026-12-10,gpu-a24,Incident,High single-bit ECC rate GPU 1 (Xid 92); restored in 2.6 h. Ageing HBM cells; remap applied at reset.,INC-2026-0247
+NE-00413,2026-12-10,gpu-a28,Incident,GPU fell off the bus GPU 7 (Xid 79); restored in 3.8 h. PCIe link fault; GPU returned after cold power cycle.,INC-2026-0248
+NE-00414,2026-12-11,gpu-a12,Incident,Fabric link flap; restored in 1.9 h. Loose fabric cable at the leaf switch.,INC-2026-0249
+NE-00415,2026-12-11,gpu-b04,Incident,Uncorrectable ECC error GPU 6 (Xid 94); restored in 2.6 h. Memory fault cleared by reset; no recurrence in 14 days.,INC-2026-0250

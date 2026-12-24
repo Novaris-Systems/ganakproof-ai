@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  test-and-check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Synthetic data is reproducible from its generator
+        run: python scripts/generate_synthetic_data.py --check
+      - name: Unit, data-integrity and retrieval tests (offline)
+        run: python -m pytest -q
+      - name: Build index and run the M1 checks (offline)
+        # Not --fail-under yet: the M1 done-when is not met (7/10, see evals/results/m1-retrieval-check.md).
+        # tests/test_retrieval.py already fails CI if the committed results drift from the code.
+        run: |
+          python -m ganakproof ingest
+          python -m ganakproof check --out evals/ci-results
+          python -m ganakproof check --questions evals/m1_holdout_questions.json --name m1-holdout-check --out evals/ci-results
+      - name: Upload check results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checks-py${{ matrix.python-version }}
+          path: evals/ci-results/

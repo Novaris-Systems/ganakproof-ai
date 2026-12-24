@@ -1,0 +1,8 @@
+tenant_id,name,tier,sla_target,pool,nodes,notification_channel
+T01,Saffronet Inference,Enterprise inference,99.9%,inference,gpu-b01 to gpu-b08,Account manager
+T02,Quillon Health AI,Enterprise inference,99.9%,inference,gpu-b09 to gpu-b16,Account manager
+T03,Brightloom AI,Startup training,99.5%,training,gpu-a01 to gpu-a12,Email
+T04,Northvane Robotics,Startup training,99.5%,training,gpu-a13 to gpu-a22,Email
+T05,Kestrelwing Labs,Startup training,99.5%,training,gpu-a23 to gpu-a32,Email
+T06,Vindhya Institute of Computational Research,Academic,best effort,academic,gpu-b17 to gpu-b24,Status page
+T07,Tapti University AI Lab,Academic,best effort,academic,gpu-b25 to gpu-b32,Status page

@@ -1,0 +1,341 @@
+{
+  "generated_at": "2026-12-24T18:37:14+00:00",
+  "embedder": "tfidf",
+  "top_k": 5,
+  "pass_rank": 3,
+  "settings_line": "heading weight 2, record embedding `full`, ID boost 0.1",
+  "cases": [
+    {
+      "id": "Q01",
+      "question": "A node just logged Xid 79. What are the first things on-call should do?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-003-gpu-fallen-off-the-bus§2"
+      ],
+      "rank": null,
+      "top": [
+        [
+          "incidents#INC-2026-0160",
+          0.414
+        ],
+        [
+          "incidents#INC-2026-0210",
+          0.4133
+        ],
+        [
+          "incidents#INC-2026-0248",
+          0.4125
+        ],
+        [
+          "incidents#INC-2026-0128",
+          0.4103
+        ],
+        [
+          "incidents#INC-2026-0137",
+          0.4069
+        ]
+      ],
+      "rank_typed": null
+    },
+    {
+      "id": "Q02",
+      "question": "When does an uncorrectable ECC error mean we must drain the node rather than let the jobs finish?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-002-ecc-and-row-remapping§3"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-002-ecc-and-row-remapping#003",
+          0.383
+        ],
+        [
+          "incidents#INC-2026-0190",
+          0.3569
+        ],
+        [
+          "incidents#INC-2026-0148",
+          0.3529
+        ],
+        [
+          "incidents#INC-2026-0215",
+          0.3509
+        ],
+        [
+          "incidents#INC-2026-0017",
+          0.3505
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "Q03",
+      "question": "How long do training tenants get to checkpoint before we drain a node?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-006-node-cordon-and-drain§3"
+      ],
+      "rank": 4,
+      "top": [
+        [
+          "ngc-rb-003-gpu-fallen-off-the-bus#002",
+          0.2686
+        ],
+        [
+          "ngc-rb-002-ecc-and-row-remapping#003",
+          0.2459
+        ],
+        [
+          "ngc-rb-004-nvlink-and-fabric-errors#002",
+          0.2433
+        ],
+        [
+          "ngc-rb-006-node-cordon-and-drain#003",
+          0.2003
+        ],
+        [
+          "incidents#INC-2026-0176",
+          0.1974
+        ]
+      ],
+      "rank_typed": 4
+    },
+    {
+      "id": "Q04",
+      "question": "What SLA credit does an enterprise inference tenant get for 3 hours of downtime in a month?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-011-sla-credit-policy§2"
+      ],
+      "rank": 2,
+      "top": [
+        [
+          "ngc-rb-008-tenant-communication#004",
+          0.6019
+        ],
+        [
+          "ngc-rb-011-sla-credit-policy#002",
+          0.3734
+        ],
+        [
+          "ngc-rb-001-gpu-error-code-triage#005",
+          0.1259
+        ],
+        [
+          "ngc-rb-011-sla-credit-policy#001",
+          0.1178
+        ],
+        [
+          "ngc-rb-012-application-caused-gpu-errors#002",
+          0.0914
+        ]
+      ],
+      "rank_typed": 2
+    },
+    {
+      "id": "Q05",
+      "question": "What evidence must an RMA ticket include, and who approves it?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-009-rma-process§2",
+        "ngc-rb-009-rma-process§3"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-009-rma-process#002",
+          0.3197
+        ],
+        [
+          "ngc-rb-006-node-cordon-and-drain#006",
+          0.1868
+        ],
+        [
+          "ngc-rb-009-rma-process#003",
+          0.1216
+        ],
+        [
+          "ngc-rb-002-ecc-and-row-remapping#006",
+          0.1108
+        ],
+        [
+          "incidents#INC-2026-0195",
+          0.0853
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "Q06",
+      "question": "Is Xid 13 a hardware fault that needs the node drained?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-012-application-caused-gpu-errors§1",
+        "ngc-rb-012-application-caused-gpu-errors§2"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-012-application-caused-gpu-errors#001",
+          0.441
+        ],
+        [
+          "incidents#INC-2026-0064",
+          0.4001
+        ],
+        [
+          "ngc-rb-001-gpu-error-code-triage#004",
+          0.3989
+        ],
+        [
+          "incidents#INC-2026-0233",
+          0.3964
+        ],
+        [
+          "incidents#INC-2026-0090",
+          0.3939
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "Q07",
+      "question": "Can we power-cycle a node during the year-end change freeze?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-010-maintenance-windows-and-change-freeze§3"
+      ],
+      "rank": 5,
+      "top": [
+        [
+          "ngc-rb-010-maintenance-windows-and-change-freeze#002",
+          0.6123
+        ],
+        [
+          "ngc-rb-010-maintenance-windows-and-change-freeze#004",
+          0.563
+        ],
+        [
+          "ngc-rb-007-gpu-reset-and-node-reboot#002",
+          0.5559
+        ],
+        [
+          "ngc-rb-010-maintenance-windows-and-change-freeze#005",
+          0.5328
+        ],
+        [
+          "ngc-rb-010-maintenance-windows-and-change-freeze#003",
+          0.4643
+        ]
+      ],
+      "rank_typed": 5
+    },
+    {
+      "id": "Q08",
+      "question": "How many times has GPU 5 on gpu-a17 fallen off the bus, and what was done each time?",
+      "source_kind": "incident",
+      "expected": [
+        "incidents#INC-2026-0179",
+        "incidents#INC-2026-0202",
+        "incidents#INC-2026-0240",
+        "node-history#gpu-a17"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "incidents#INC-2026-0179",
+          0.6127
+        ],
+        [
+          "incidents#INC-2026-0202",
+          0.5539
+        ],
+        [
+          "incidents#INC-2026-0240",
+          0.5534
+        ],
+        [
+          "incidents#INC-2026-0160",
+          0.4694
+        ],
+        [
+          "incidents#INC-2026-0210",
+          0.4686
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "Q09",
+      "question": "Has gpu-b05 had GPUs replaced under RMA?",
+      "source_kind": "node_history",
+      "expected": [
+        "node-history#gpu-b05",
+        "incidents#INC-2026-0198",
+        "incidents#INC-2026-0242"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "incidents#INC-2026-0198",
+          0.3822
+        ],
+        [
+          "incidents#INC-2026-0242",
+          0.3733
+        ],
+        [
+          "node-history#gpu-b05",
+          0.3411
+        ],
+        [
+          "incidents#INC-2026-0229",
+          0.3188
+        ],
+        [
+          "incidents#INC-2026-0228",
+          0.1984
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "Q10",
+      "question": "How long did it take to restore gpu-b21 after the NVLink errors in November?",
+      "source_kind": "incident",
+      "expected": [
+        "incidents#INC-2026-0212",
+        "incidents#INC-2026-0237",
+        "node-history#gpu-b21"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "incidents#INC-2026-0212",
+          0.5141
+        ],
+        [
+          "incidents#INC-2026-0237",
+          0.4871
+        ],
+        [
+          "node-history#gpu-b21",
+          0.4054
+        ],
+        [
+          "ngc-rb-004-nvlink-and-fabric-errors#001",
+          0.2265
+        ],
+        [
+          "incidents#INC-2026-0088",
+          0.2217
+        ]
+      ],
+      "rank_typed": 1
+    }
+  ],
+  "passed": 7,
+  "passed_typed": 7,
+  "total": 10
+}

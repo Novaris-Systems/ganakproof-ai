@@ -1,0 +1,25 @@
+{
+  "_comment": "M1 acceptance questions. Pass = any acceptable source in `expected` appears at rank 1-3. An entry `doc-id§N` accepts any chunk of that runbook whose section heading starts with N (so §3 also accepts 3.1); other entries are exact chunk ids (`incidents#INC-…`, `node-history#gpu-…`). Questions and expected sources were written after the synthetic data was generated and before the first retrieval run, and are not changed after seeing results. Synthetic Nilgiri GPU Cloud corpus.",
+  "cases": [
+    {"id": "Q01", "question": "A node just logged Xid 79. What are the first things on-call should do?", "source_kind": "runbook",
+     "expected": ["ngc-rb-003-gpu-fallen-off-the-bus§2"]},
+    {"id": "Q02", "question": "When does an uncorrectable ECC error mean we must drain the node rather than let the jobs finish?", "source_kind": "runbook",
+     "expected": ["ngc-rb-002-ecc-and-row-remapping§3"]},
+    {"id": "Q03", "question": "How long do training tenants get to checkpoint before we drain a node?", "source_kind": "runbook",
+     "expected": ["ngc-rb-006-node-cordon-and-drain§3"]},
+    {"id": "Q04", "question": "What SLA credit does an enterprise inference tenant get for 3 hours of downtime in a month?", "source_kind": "runbook",
+     "expected": ["ngc-rb-011-sla-credit-policy§2"]},
+    {"id": "Q05", "question": "What evidence must an RMA ticket include, and who approves it?", "source_kind": "runbook",
+     "expected": ["ngc-rb-009-rma-process§2", "ngc-rb-009-rma-process§3"]},
+    {"id": "Q06", "question": "Is Xid 13 a hardware fault that needs the node drained?", "source_kind": "runbook",
+     "expected": ["ngc-rb-012-application-caused-gpu-errors§1", "ngc-rb-012-application-caused-gpu-errors§2"]},
+    {"id": "Q07", "question": "Can we power-cycle a node during the year-end change freeze?", "source_kind": "runbook",
+     "expected": ["ngc-rb-010-maintenance-windows-and-change-freeze§3"]},
+    {"id": "Q08", "question": "How many times has GPU 5 on gpu-a17 fallen off the bus, and what was done each time?", "source_kind": "incident",
+     "expected": ["incidents#INC-2026-0179", "incidents#INC-2026-0202", "incidents#INC-2026-0240", "node-history#gpu-a17"]},
+    {"id": "Q09", "question": "Has gpu-b05 had GPUs replaced under RMA?", "source_kind": "node_history",
+     "expected": ["node-history#gpu-b05", "incidents#INC-2026-0198", "incidents#INC-2026-0242"]},
+    {"id": "Q10", "question": "How long did it take to restore gpu-b21 after the NVLink errors in November?", "source_kind": "incident",
+     "expected": ["incidents#INC-2026-0212", "incidents#INC-2026-0237", "node-history#gpu-b21"]}
+  ]
+}
