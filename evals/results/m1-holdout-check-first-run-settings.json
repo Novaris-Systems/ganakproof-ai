@@ -1,0 +1,272 @@
+{
+  "generated_at": "2026-12-24T18:37:19+00:00",
+  "embedder": "tfidf",
+  "top_k": 5,
+  "pass_rank": 3,
+  "settings_line": "heading weight 2, record embedding `full`, ID boost 0.1",
+  "cases": [
+    {
+      "id": "H01",
+      "question": "What GPU temperature means we should cordon the node?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-005-thermal-and-power-events§1"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-005-thermal-and-power-events#001",
+          0.357
+        ],
+        [
+          "incidents#INC-2026-0014",
+          0.233
+        ],
+        [
+          "incidents#INC-2026-0246",
+          0.2326
+        ],
+        [
+          "incidents#INC-2026-0071",
+          0.232
+        ],
+        [
+          "incidents#INC-2026-0143",
+          0.2319
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "H02",
+      "question": "How quickly must an enterprise tenant be told about an incident?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-008-tenant-communication§1"
+      ],
+      "rank": null,
+      "top": [
+        [
+          "ngc-rb-001-gpu-error-code-triage#005",
+          0.1927
+        ],
+        [
+          "incidents#INC-2026-0115",
+          0.163
+        ],
+        [
+          "incidents#INC-2026-0131",
+          0.1625
+        ],
+        [
+          "incidents#INC-2026-0076",
+          0.1621
+        ],
+        [
+          "00-about-this-knowledge-base#003",
+          0.1615
+        ]
+      ],
+      "rank_typed": 3
+    },
+    {
+      "id": "H03",
+      "question": "What does Xid 63 mean and when should the GPU reset happen?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-002-ecc-and-row-remapping§4"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-002-ecc-and-row-remapping#004",
+          0.4369
+        ],
+        [
+          "ngc-rb-002-ecc-and-row-remapping#005",
+          0.3777
+        ],
+        [
+          "incidents#INC-2026-0012",
+          0.3699
+        ],
+        [
+          "incidents#INC-2026-0006",
+          0.3679
+        ],
+        [
+          "incidents#INC-2026-0121",
+          0.3678
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "H04",
+      "question": "What checks must pass after a GPU reset before the node goes back into service?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-007-gpu-reset-and-node-reboot§3"
+      ],
+      "rank": null,
+      "top": [
+        [
+          "ngc-rb-006-node-cordon-and-drain#006",
+          0.1929
+        ],
+        [
+          "ngc-rb-009-rma-process#004",
+          0.1293
+        ],
+        [
+          "ngc-rb-007-gpu-reset-and-node-reboot#004",
+          0.0891
+        ],
+        [
+          "ngc-rb-007-gpu-reset-and-node-reboot#005",
+          0.0888
+        ],
+        [
+          "ngc-rb-007-gpu-reset-and-node-reboot#000",
+          0.0719
+        ]
+      ],
+      "rank_typed": null
+    },
+    {
+      "id": "H05",
+      "question": "Why does gpu-a09 keep overheating?",
+      "source_kind": "incident",
+      "expected": [
+        "incidents#INC-2026-0165",
+        "incidents#INC-2026-0195",
+        "node-history#gpu-a09",
+        "ngc-rb-005-thermal-and-power-events§2"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "incidents#INC-2026-0165",
+          0.4945
+        ],
+        [
+          "incidents#INC-2026-0195",
+          0.4697
+        ],
+        [
+          "node-history#gpu-a09",
+          0.3617
+        ],
+        [
+          "incidents#INC-2026-0014",
+          0.2777
+        ],
+        [
+          "incidents#INC-2026-0246",
+          0.2773
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "H06",
+      "question": "Which node missed the September driver upgrade?",
+      "source_kind": "node_history",
+      "expected": [
+        "node-history#gpu-a26",
+        "incidents#INC-2026-0223"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "incidents#INC-2026-0223",
+          0.2625
+        ],
+        [
+          "node-history#gpu-a26",
+          0.1182
+        ],
+        [
+          "node-history#gpu-a31",
+          0.0476
+        ],
+        [
+          "node-history#gpu-s01",
+          0.0465
+        ],
+        [
+          "node-history#gpu-s04",
+          0.0457
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "H07",
+      "question": "When is the weekly maintenance window?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-010-maintenance-windows-and-change-freeze§1"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-010-maintenance-windows-and-change-freeze#001",
+          0.1829
+        ],
+        [
+          "node-history#gpu-a31",
+          0.1697
+        ],
+        [
+          "node-history#gpu-s01",
+          0.1659
+        ],
+        [
+          "ngc-rb-009-rma-process#004",
+          0.1656
+        ],
+        [
+          "node-history#gpu-s04",
+          0.1629
+        ]
+      ],
+      "rank_typed": 1
+    },
+    {
+      "id": "H08",
+      "question": "What do we do if a fabric link flaps more than three times in an hour?",
+      "source_kind": "runbook",
+      "expected": [
+        "ngc-rb-004-nvlink-and-fabric-errors§3"
+      ],
+      "rank": 1,
+      "top": [
+        [
+          "ngc-rb-004-nvlink-and-fabric-errors#003",
+          0.4187
+        ],
+        [
+          "incidents#INC-2026-0219",
+          0.4145
+        ],
+        [
+          "incidents#INC-2026-0045",
+          0.411
+        ],
+        [
+          "incidents#INC-2026-0150",
+          0.4105
+        ],
+        [
+          "incidents#INC-2026-0193",
+          0.4104
+        ]
+      ],
+      "rank_typed": 1
+    }
+  ],
+  "passed": 6,
+  "passed_typed": 7,
+  "total": 8
+}
